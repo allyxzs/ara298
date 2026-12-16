@@ -1,0 +1,10 @@
+#!/bin/sh
+# ARA 298 Cartas & Correspondências — lançador Rust (sem crates externas).
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara298"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
