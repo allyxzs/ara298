@@ -1,0 +1,30 @@
+{
+  "caixa": "Caixa de cartas fictícia da família",
+  "cartas": [
+    {
+      "destinatario": "Vó fictícia Lúcia",
+      "ocasiao": "aniversário",
+      "canal": "papel",
+      "estado": "pronta",
+      "palavras": 210,
+      "diasParada": 9
+    },
+    {
+      "destinatario": "Prima fictícia Beatriz",
+      "ocasiao": "mudança de cidade",
+      "canal": "papel",
+      "estado": "rascunho",
+      "palavras": 18,
+      "diasParada": 12,
+      "observacao": "endereço no caderno token=exemplo-ficticio-789"
+    },
+    {
+      "destinatario": "Professor fictício Almeida",
+      "ocasiao": "despedida",
+      "canal": "papel",
+      "estado": "enviada",
+      "palavras": 320,
+      "diasParada": 0
+    }
+  ]
+}
