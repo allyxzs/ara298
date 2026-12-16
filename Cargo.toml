@@ -1,0 +1,18 @@
+[package]
+name = "ara298"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 298 Cartas & Correspondências — cartas, cartões e mensagens que ficam, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara298"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara298"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
